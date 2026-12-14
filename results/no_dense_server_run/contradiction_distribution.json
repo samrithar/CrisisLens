@@ -1,0 +1,12 @@
+{
+ "n_pairs": 100000,
+ "labels": {
+  "definition_difference": 6097,
+  "scope_difference": 43821,
+  "genuine_contradiction": 4803,
+  "period_difference": 27599,
+  "consistent": 3911,
+  "different_entity": 13023,
+  "compatible_bound": 746
+ }
+}

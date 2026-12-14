@@ -1,0 +1,232 @@
+[
+ {
+  "id": "H01",
+  "query": "How many people were injured in the Venezuela earthquakes by June 26, 2026?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "3,360",
+  "reference_values": [
+   3360
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "venezuela_eq_2026__currentevents__2026-06-26*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Current events 2026-06-26: 'over 3,360 injured'"
+ },
+ {
+  "id": "H02",
+  "query": "How many people had been injured in the 2025 Myanmar earthquake by March 29, 2025?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "3,400",
+  "reference_values": [
+   3400
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "myanmar_eq_2025__wikipedia__2025-03-29*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2025-03-29: 'More than 3,400 people were injured.'"
+ },
+ {
+  "id": "H03",
+  "query": "How many people had died in Jamaica from Hurricane Melissa by November 1, 2025?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "22",
+  "reference_values": [
+   22
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "melissa_2025__wikipedia__2025-11-01*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2025-11-01: 'Jamaica - Deaths: 22'"
+ },
+ {
+  "id": "H04",
+  "query": "How many people had been injured in the 2026 Nepal-Tibet floods by August 29, 2026?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "1,473",
+  "reference_values": [
+   1473
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2026__wikipedia__2026-08-29*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-08-29: 'Injuries: 1,473+ (in Nepal)'"
+ },
+ {
+  "id": "H05",
+  "query": "How many people are still missing in Tibet after the 2026 Nepal-Tibet floods?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "519",
+  "reference_values": [
+   519
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2026__wikipedia__2026-12-09*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-12-09: '43 people died, and 519 are missing in Tibet'"
+ },
+ {
+  "id": "H06",
+  "query": "How many people had died in the Venezuela earthquakes by June 25, 2026?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "188",
+  "reference_values": [
+   188
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "venezuela_eq_2026__currentevents__2026-06-25*",
+   "venezuela_eq_2026__wikipedia__2026-06-25*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Current events 2026-06-25: 'rises to 188 people killed'"
+ },
+ {
+  "id": "H07",
+  "query": "How many people were missing in Nepal by August 29, 2026 after the floods?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "2,426, 2,400",
+  "reference_values": [
+   2426,
+   2400
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2026__wikipedia__2026-08-29*",
+   "nepal_flood_2026__currentevents__2026-08-29*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-08-29 (NDRRMA): 2,426 missing; Current events: more than 2,400"
+ },
+ {
+  "id": "H08",
+  "query": "How many people were still missing in Haiti from Hurricane Melissa by November 4, 2025?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "13",
+  "reference_values": [
+   13
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "melissa_2025__currentevents__2025-11-04*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Current events 2025-11-04: '13 others still missing'"
+ },
+ {
+  "id": "H09",
+  "query": "How many people had died from Hurricane Melissa by October 29, 2025?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "44",
+  "reference_values": [
+   44
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "melissa_2025__wikipedia__2025-10-29*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2025-10-29: 'Total - Deaths: 44'"
+ },
+ {
+  "id": "H10",
+  "query": "How many people were injured in Mandalay in the 2025 Myanmar earthquake by March 29, 2025?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "1,670",
+  "reference_values": [
+   1670
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "myanmar_eq_2025__wikipedia__2025-03-29*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2025-03-29: 'In Mandalay, 674 people died, 1,670 were injured'"
+ },
+ {
+  "id": "H11",
+  "query": "Compare deaths in Jamaica and Haiti from Hurricane Melissa as of November 1, 2025",
+  "intent": "comparative",
+  "type": "comparative",
+  "answerable": true,
+  "reference_answer": "22, 30",
+  "reference_values": [
+   22,
+   30
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "melissa_2025__wikipedia__2025-11-01*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2025-11-01: '30 ... in Haiti and 22 in Jamaica'"
+ },
+ {
+  "id": "H12",
+  "query": "How many people died in Mexico because of Hurricane Melissa?",
+  "intent": "exact_lookup",
+  "type": "unanswerable",
+  "answerable": false,
+  "reference_answer": "(abstain)",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Mexico appears only as 'Gulf of Mexico'"
+ },
+ {
+  "id": "H13",
+  "query": "How many people died in the 2023 Morocco earthquake?",
+  "intent": "exact_lookup",
+  "type": "unanswerable",
+  "answerable": false,
+  "reference_answer": "(abstain)",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "event not in corpus"
+ }
+]

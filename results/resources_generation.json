@@ -1,0 +1,56 @@
+[
+ {
+  "model": "qwen2.5:0.5b",
+  "context_chunks": 2,
+  "ms_median": 560,
+  "ms_p90": 1632,
+  "generated_sentences": 21,
+  "generated_verified_ratio": 0.571,
+  "accuracy": 0.65
+ },
+ {
+  "model": "qwen2.5:0.5b",
+  "context_chunks": 4,
+  "ms_median": 564,
+  "ms_p90": 639,
+  "generated_sentences": 22,
+  "generated_verified_ratio": 0.545,
+  "accuracy": 0.65
+ },
+ {
+  "model": "qwen2.5:0.5b",
+  "context_chunks": 8,
+  "ms_median": 536,
+  "ms_p90": 616,
+  "generated_sentences": 22,
+  "generated_verified_ratio": 0.545,
+  "accuracy": 0.65
+ },
+ {
+  "model": "qwen2.5:1.5b",
+  "context_chunks": 2,
+  "ms_median": 995,
+  "ms_p90": 2271,
+  "generated_sentences": 21,
+  "generated_verified_ratio": 0.524,
+  "accuracy": 0.65
+ },
+ {
+  "model": "qwen2.5:1.5b",
+  "context_chunks": 4,
+  "ms_median": 970,
+  "ms_p90": 1711,
+  "generated_sentences": 22,
+  "generated_verified_ratio": 0.5,
+  "accuracy": 0.65
+ },
+ {
+  "model": "qwen2.5:1.5b",
+  "context_chunks": 8,
+  "ms_median": 933,
+  "ms_p90": 1734,
+  "generated_sentences": 22,
+  "generated_verified_ratio": 0.5,
+  "accuracy": 0.65
+ }
+]

@@ -1,0 +1,32 @@
+[
+ {
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "params_M": 22.7,
+  "dim": 384,
+  "encode_s_total": 42.6,
+  "encode_ms_per_chunk": 19.95,
+  "index_MB": 3.28,
+  "dense_recall@5": 0.3374,
+  "query_ms_median": 8.3
+ },
+ {
+  "model": "BAAI/bge-small-en-v1.5",
+  "params_M": 33.4,
+  "dim": 384,
+  "encode_s_total": 95.2,
+  "encode_ms_per_chunk": 44.61,
+  "index_MB": 3.28,
+  "dense_recall@5": 0.3283,
+  "query_ms_median": 13.65
+ },
+ {
+  "model": "sentence-transformers/all-mpnet-base-v2",
+  "params_M": 109.5,
+  "dim": 768,
+  "encode_s_total": 232.6,
+  "encode_ms_per_chunk": 108.94,
+  "index_MB": 6.56,
+  "dense_recall@5": 0.1972,
+  "query_ms_median": 48.28
+ }
+]

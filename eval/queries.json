@@ -1,0 +1,1140 @@
+[
+ {
+  "id": "Q01",
+  "query": "How many people died in Nepal in the 2026 Nepal-Tibet floods according to the latest report?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "At least 5,366 deaths in Nepal",
+  "reference_values": [
+   5366
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2026__wikipedia__2026-12-09*",
+   "nepal_flood_2026__wikipedia__2026-10*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-12-09: 'As of 3 December 2026, 5,366 people died, 1,370 are missing, and 9,287 were injured in Nepal.'"
+ },
+ {
+  "id": "Q02",
+  "query": "How many people were killed in Tibet by the 2026 Nepal-Tibet floods?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "43",
+  "reference_values": [
+   43
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2026__wikipedia__2026-12-09*",
+   "nepal_flood_2026__wikipedia__2026-09-12*",
+   "nepal_flood_2026__wikipedia__2026-10*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-12-09: '43 deaths and 519 missing in the Tibet Autonomous Region of China'"
+ },
+ {
+  "id": "Q03",
+  "query": "How many people are still missing in Nepal after the 2026 Nepal flash flood?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "1,370",
+  "reference_values": [
+   1370
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2026__wikipedia__2026-12-09*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-12-09: '1,370 are missing ... in Nepal'"
+ },
+ {
+  "id": "Q04",
+  "query": "How many people were injured in the 2026 Nepal-Tibet floods?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "9,287",
+  "reference_values": [
+   9287
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2026__wikipedia__2026-12-09*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-12-09 infobox 'Injuries: 9,287+'"
+ },
+ {
+  "id": "Q05",
+  "query": "How many people had died in the 2026 Nepal flash flood by August 27, 2026?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "389, 392",
+  "reference_values": [
+   389,
+   392
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2026__wikipedia__2026-08-27*",
+   "nepal_flood_2026__currentevents__2026-08-27*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Current events 2026-08-27: 'killed at least 392 people'; Wikipedia rev. 2026-08-27: 389 in Nepal"
+ },
+ {
+  "id": "Q06",
+  "query": "What was the death toll of the Bhote Koshi flood as of August 29, 2026?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "669, 675, 682",
+  "reference_values": [
+   669,
+   675,
+   682
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2026__wikipedia__2026-08-29*",
+   "nepal_flood_2026__currentevents__2026-08-29*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Current events 2026-08-29: 'death toll ... rises to 669'; Wikipedia rev. 2026-08-29: 675/682"
+ },
+ {
+  "id": "Q07",
+  "query": "How did the reported death toll of the 2026 Nepal-Tibet floods change over time?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "From 160 (26 Aug) to at least 5,366 in Nepal / 5,409 total (Dec 2026)",
+  "reference_values": [
+   5366,
+   5409
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2026__wikipedia__*",
+   "nepal_flood_2026__currentevents__*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Current events 2026-08-26 (160) ... Wikipedia rev. 2026-12-09 (5,366 / 5,409)"
+ },
+ {
+  "id": "Q08",
+  "query": "Compare the death tolls in Nepal and Tibet from the 2026 Nepal-Tibet floods",
+  "intent": "comparative",
+  "type": "comparative",
+  "answerable": true,
+  "reference_answer": "5,366, 43",
+  "reference_values": [
+   5366,
+   43
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2026__wikipedia__2026-12-09*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-12-09"
+ },
+ {
+  "id": "Q09",
+  "query": "What triggered the 2026 Nepal-Tibet floods?",
+  "intent": "semantic",
+  "type": "semantic",
+  "answerable": true,
+  "reference_answer": "A glacier/ice-rock collapse and debris flow near the Nepal-Tibet border",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2026__*"
+  ],
+  "evidence_keywords": [
+   "glacier",
+   "collapse",
+   "debris"
+  ],
+  "answer_kind": "value",
+  "verified_by": "Current events 2026-08-27 (USGS: glacial collapse and debris flow)"
+ },
+ {
+  "id": "Q10",
+  "query": "Why was the 2026 Nepal flash flood so deadly?",
+  "intent": "semantic",
+  "type": "semantic",
+  "answerable": true,
+  "reference_answer": "Sudden flood without warning through populated river valleys, villages and hydropower sites",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2026__wikipedia*"
+  ],
+  "evidence_keywords": [
+   "warning",
+   "hydropower",
+   "villages",
+   "river"
+  ],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia revisions"
+ },
+ {
+  "id": "Q11",
+  "query": "Which organisations took part in the rescue and relief effort after the 2026 Nepal flash flood?",
+  "intent": "relational",
+  "type": "relational",
+  "answerable": true,
+  "reference_answer": "Nepal Army, Nepal Police, Armed Police Force, international teams",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2026__*"
+  ],
+  "evidence_keywords": [
+   "army",
+   "police",
+   "rescue"
+  ],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia revisions"
+ },
+ {
+  "id": "Q12",
+  "query": "What did the United States Geological Survey say caused the seismic signal of the 2026 Nepal-Tibet floods?",
+  "intent": "relational",
+  "type": "relational",
+  "answerable": true,
+  "reference_answer": "A glacial collapse and debris flow, not an earthquake",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2026__currentevents__2026-08-27*",
+   "nepal_flood_2026__wikipedia*"
+  ],
+  "evidence_keywords": [
+   "glacial",
+   "debris",
+   "earthquake"
+  ],
+  "answer_kind": "value",
+  "verified_by": "Current events 2026-08-27"
+ },
+ {
+  "id": "Q13",
+  "query": "How many people were reported missing in Nepal on August 27, 2026 after the floods?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "900, 910",
+  "reference_values": [
+   900,
+   910
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2026__currentevents__2026-08-27*",
+   "nepal_flood_2026__wikipedia__2026-08-27*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Current events 2026-08-27: 'left over 900 more missing'"
+ },
+ {
+  "id": "Q14",
+  "query": "What was the magnitude of the 2026 Venezuela mainshock?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "7.5",
+  "reference_values": [
+   7.5
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "venezuela_eq_2026__usgs*",
+   "venezuela_eq_2026__currentevents__2026-06-24*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "USGS us6000t7zp: M 7.5"
+ },
+ {
+  "id": "Q15",
+  "query": "What was the magnitude of the foreshock of the 2026 Venezuela earthquakes?",
+  "intent": "exact_lookup",
+  "type": "multi_hop",
+  "answerable": true,
+  "reference_answer": "7.2",
+  "reference_values": [
+   7.2
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "venezuela_eq_2026__usgs*",
+   "venezuela_eq_2026__currentevents__2026-06-24*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "USGS us6000t7zc: M 7.2"
+ },
+ {
+  "id": "Q16",
+  "query": "How many people died in the 2026 Venezuela earthquakes according to the latest official figures?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "6,509",
+  "reference_values": [
+   6509
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "venezuela_eq_2026__wikipedia__2026-12-10*",
+   "venezuela_eq_2026__wikipedia__2026-08-29*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-12-10: 'official government figures released on 24 August, at least 6,509 people died'"
+ },
+ {
+  "id": "Q17",
+  "query": "How many people were injured in the 2026 Venezuela earthquakes?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "226,696",
+  "reference_values": [
+   226696
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "venezuela_eq_2026__wikipedia__2026-12-10*",
+   "venezuela_eq_2026__wikipedia__2026-08-29*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-12-10: '226,696 were injured or hospitalized'"
+ },
+ {
+  "id": "Q18",
+  "query": "How many people had died in the Venezuela earthquakes by June 26, 2026?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "920",
+  "reference_values": [
+   920
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "venezuela_eq_2026__currentevents__2026-06-26*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Current events 2026-06-26: 'rises to 920 people killed'"
+ },
+ {
+  "id": "Q19",
+  "query": "How many people were reported missing after the Venezuela earthquakes on June 26, 2026?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "51,000",
+  "reference_values": [
+   51000
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "venezuela_eq_2026__currentevents__2026-06-26*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Current events 2026-06-26: '51,000 reported missing'"
+ },
+ {
+  "id": "Q20",
+  "query": "How did the confirmed death toll of the 2026 Venezuela earthquakes change over time?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "From 188 (25 Jun) to 6,509 (24 Aug official figures)",
+  "reference_values": [
+   6509
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "venezuela_eq_2026__*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Current events 2026-06-25 ... Wikipedia rev. 2026-12-10"
+ },
+ {
+  "id": "Q21",
+  "query": "How many deaths did the USGS PAGER model estimate for the 2026 Venezuela earthquakes?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "An estimate of more than 10,000 (up to 100,000) fatalities",
+  "reference_values": [
+   10000,
+   100000
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "venezuela_eq_2026__wikipedia*",
+   "venezuela_eq_2026__usgs__pager*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-06-27: PAGER predicted the toll could exceed 10,000"
+ },
+ {
+  "id": "Q22",
+  "query": "How much direct physical damage did the United Nations estimate for the Venezuela earthquakes?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "6.7e+09",
+  "reference_values": [
+   6700000000.0
+  ],
+  "tolerance": 0.01,
+  "relevant_docs": [
+   "venezuela_eq_2026__currentevents__2026-06-27*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Current events 2026-06-27: 'approximately US$ 6.7 billion in direct physical damage'"
+ },
+ {
+  "id": "Q23",
+  "query": "At what depth did the 2026 Venezuela mainshock occur?",
+  "intent": "exact_lookup",
+  "type": "exact_text",
+  "answerable": true,
+  "reference_answer": "10 km",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "venezuela_eq_2026__usgs__event*"
+  ],
+  "evidence_keywords": [
+   "depth",
+   "10 km"
+  ],
+  "answer_kind": "value",
+  "verified_by": "USGS us6000t7zp depth 10 km"
+ },
+ {
+  "id": "Q24",
+  "query": "Why did so many buildings collapse in the 2026 Venezuela earthquakes?",
+  "intent": "semantic",
+  "type": "semantic",
+  "answerable": true,
+  "reference_answer": "Vulnerable unreinforced masonry and informal construction",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "venezuela_eq_2026__wikipedia*"
+  ],
+  "evidence_keywords": [
+   "masonry",
+   "building",
+   "construction",
+   "vulnerable"
+  ],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia revisions"
+ },
+ {
+  "id": "Q25",
+  "query": "Which agencies reported on the 2026 Venezuela earthquakes?",
+  "intent": "relational",
+  "type": "relational",
+  "answerable": true,
+  "reference_answer": "USGS, the Venezuelan government, FUNVISIS, the UN",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "venezuela_eq_2026__*"
+  ],
+  "evidence_keywords": [
+   "usgs",
+   "government"
+  ],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia revisions"
+ },
+ {
+  "id": "Q26",
+  "query": "What was the magnitude of the 2025 Myanmar earthquake?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "7.7",
+  "reference_values": [
+   7.7
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "myanmar_eq_2025__usgs*",
+   "myanmar_eq_2025__currentevents*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "USGS us7000pn9s: M 7.7"
+ },
+ {
+  "id": "Q27",
+  "query": "How many people died in total in the 2025 Myanmar earthquake?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "5,456",
+  "reference_values": [
+   5456
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "myanmar_eq_2025__wikipedia__2026-12-08*",
+   "myanmar_eq_2025__wikipedia__2025-05*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-12-08: 'Total - Deaths: 5,456'"
+ },
+ {
+  "id": "Q28",
+  "query": "How many people died in Thailand because of the 2025 Myanmar earthquake?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "103",
+  "reference_values": [
+   103
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "myanmar_eq_2025__wikipedia__2026-12-08*",
+   "myanmar_eq_2025__wikipedia__2025-05*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-12-08: 'Thailand - Deaths: 103'"
+ },
+ {
+  "id": "Q29",
+  "query": "How many people died in Myanmar itself in the 2025 Myanmar earthquake?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "5,352",
+  "reference_values": [
+   5352
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "myanmar_eq_2025__wikipedia__2026-12-08*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-12-08: 'Myanmar - Deaths: 5,352'"
+ },
+ {
+  "id": "Q30",
+  "query": "How many people were injured in the 2025 Myanmar earthquake?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "11,404, 11,366",
+  "reference_values": [
+   11404,
+   11366
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "myanmar_eq_2025__wikipedia__2026-12-08*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-12-08: 'Total ... Injuries: 11,404' (Myanmar 11,366)"
+ },
+ {
+  "id": "Q31",
+  "query": "How many people were still missing after the 2025 Myanmar earthquake?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "538",
+  "reference_values": [
+   538
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "myanmar_eq_2025__wikipedia__2026-12-08*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-12-08: 'Missing: 538'"
+ },
+ {
+  "id": "Q32",
+  "query": "How many people had died in the Myanmar earthquake by March 31, 2025?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "3,050",
+  "reference_values": [
+   3050
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "myanmar_eq_2025__currentevents__2025-03-31*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Current events 2025-03-31: 'death toll ... rises to over 3,050'"
+ },
+ {
+  "id": "Q33",
+  "query": "How many people had been killed in Myanmar on the day of the earthquake, March 28, 2025?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "1,000",
+  "reference_values": [
+   1000
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "myanmar_eq_2025__currentevents__2025-03-28*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Current events 2025-03-28: 'Over 1,000 people are killed in Myanmar'"
+ },
+ {
+  "id": "Q34",
+  "query": "How did the death toll of the 2025 Myanmar earthquake change over time?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "From over 1,000 (28 Mar 2025) to 5,456 (final)",
+  "reference_values": [
+   5456,
+   5352
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "myanmar_eq_2025__*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Current events 2025-03-28 ... Wikipedia rev. 2026-12-08"
+ },
+ {
+  "id": "Q35",
+  "query": "Compare deaths in Myanmar and Thailand from the 2025 Myanmar earthquake",
+  "intent": "comparative",
+  "type": "comparative",
+  "answerable": true,
+  "reference_answer": "5,352, 103",
+  "reference_values": [
+   5352,
+   103
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "myanmar_eq_2025__wikipedia__2026-12-08*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-12-08"
+ },
+ {
+  "id": "Q36",
+  "query": "Was there a strong aftershock after the 2025 Myanmar earthquake and what was its magnitude?",
+  "intent": "exact_lookup",
+  "type": "multi_hop",
+  "answerable": true,
+  "reference_answer": "6.7",
+  "reference_values": [
+   6.7
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "myanmar_eq_2025__usgs*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "USGS us7000pn9z: M 6.7, 12 minutes after the main shock"
+ },
+ {
+  "id": "Q37",
+  "query": "Why did a skyscraper collapse in Bangkok during the Myanmar earthquake?",
+  "intent": "semantic",
+  "type": "semantic",
+  "answerable": true,
+  "reference_answer": "An under-construction government office tower collapsed; construction quality was investigated",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "myanmar_eq_2025__*"
+  ],
+  "evidence_keywords": [
+   "construction",
+   "bangkok",
+   "building"
+  ],
+  "answer_kind": "value",
+  "verified_by": "Current events 2025-03-28; Wikipedia revisions"
+ },
+ {
+  "id": "Q38",
+  "query": "Which countries sent rescue teams to Myanmar after the 2025 earthquake?",
+  "intent": "relational",
+  "type": "relational",
+  "answerable": true,
+  "reference_answer": "China, India, Russia, Thailand and others",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "myanmar_eq_2025__wikipedia*"
+  ],
+  "evidence_keywords": [
+   "china",
+   "india",
+   "rescue"
+  ],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia revisions"
+ },
+ {
+  "id": "Q39",
+  "query": "How many fatalities was Hurricane Melissa responsible for according to the National Hurricane Center?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "93",
+  "reference_values": [
+   93
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "melissa_2025__nhc*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "NHC TCR (19 May 2026): 'Melissa is responsible for 93 fatalities.'"
+ },
+ {
+  "id": "Q40",
+  "query": "How many people died in Jamaica because of Hurricane Melissa?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "45",
+  "reference_values": [
+   45
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "melissa_2025__nhc*",
+   "melissa_2025__wikipedia__2026*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "NHC TCR: 'Government officials in Jamaica reported that Melissa caused 45 fatalities.'"
+ },
+ {
+  "id": "Q41",
+  "query": "How many people died in Haiti because of Hurricane Melissa?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "43",
+  "reference_values": [
+   43
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "melissa_2025__nhc*",
+   "melissa_2025__wikipedia__2026*",
+   "melissa_2025__currentevents__2025-11-04*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "NHC TCR: 'The government of Haiti reported at least 43 deaths'"
+ },
+ {
+  "id": "Q42",
+  "query": "Where did Hurricane Melissa make landfall in Jamaica?",
+  "intent": "relational",
+  "type": "relational",
+  "answerable": true,
+  "reference_answer": "Near New Hope, Westmoreland Parish, as a category 5 hurricane",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "melissa_2025__nhc*",
+   "melissa_2025__currentevents__2025-10-28*"
+  ],
+  "evidence_keywords": [
+   "new hope",
+   "westmoreland"
+  ],
+  "answer_kind": "value",
+  "verified_by": "NHC TCR: 'landfall ... near New Hope, Jamaica'"
+ },
+ {
+  "id": "Q43",
+  "query": "Which parish of Jamaica recorded the most deaths from Hurricane Melissa?",
+  "intent": "comparative",
+  "type": "ranking",
+  "answerable": true,
+  "reference_answer": "St. Elizabeth",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "melissa_2025__nhc*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "location",
+  "verified_by": "NHC TCR: 'St. Elizabeth recorded the highest number of storm-related deaths, with 18'"
+ },
+ {
+  "id": "Q44",
+  "query": "How many people had died in Haiti from Hurricane Melissa by November 4, 2025?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "43",
+  "reference_values": [
+   43
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "melissa_2025__currentevents__2025-11-04*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Current events 2025-11-04: 'increases to 43 deaths'"
+ },
+ {
+  "id": "Q45",
+  "query": "How did the reported death toll of Hurricane Melissa change over time?",
+  "intent": "temporal",
+  "type": "temporal",
+  "answerable": true,
+  "reference_answer": "From 44 (29 Oct 2025) to 95 (Wikipedia) / 93 (NHC final report)",
+  "reference_values": [
+   93,
+   95
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "melissa_2025__*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2025-10-29 ... NHC TCR"
+ },
+ {
+  "id": "Q46",
+  "query": "How many people died in the country where Hurricane Melissa made landfall as a category 5 hurricane?",
+  "intent": "comparative",
+  "type": "bridge",
+  "answerable": true,
+  "reference_answer": "45",
+  "reference_values": [
+   45
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "melissa_2025__nhc*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "NHC TCR: landfall near New Hope, Jamaica; 45 fatalities in Jamaica"
+ },
+ {
+  "id": "Q47",
+  "query": "Compare Hurricane Melissa deaths in Jamaica and Haiti",
+  "intent": "comparative",
+  "type": "comparative",
+  "answerable": true,
+  "reference_answer": "45, 43",
+  "reference_values": [
+   45,
+   43
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "melissa_2025__nhc*",
+   "melissa_2025__wikipedia__2026*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "NHC TCR"
+ },
+ {
+  "id": "Q48",
+  "query": "Why was Hurricane Melissa so destructive in Jamaica?",
+  "intent": "semantic",
+  "type": "semantic",
+  "answerable": true,
+  "reference_answer": "Category 5 landfall with extreme winds, storm surge and heavy rain",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "melissa_2025__nhc*",
+   "melissa_2025__wikipedia*"
+  ],
+  "evidence_keywords": [
+   "category 5",
+   "wind",
+   "surge",
+   "rain"
+  ],
+  "answer_kind": "value",
+  "verified_by": "NHC TCR"
+ },
+ {
+  "id": "Q49",
+  "query": "How many deaths does Wikipedia attribute to Hurricane Melissa in total?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "95",
+  "reference_values": [
+   95
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "melissa_2025__wikipedia__2026*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-12-13: 'In all, 95 deaths were attributed to Melissa'"
+ },
+ {
+  "id": "Q50",
+  "query": "Did the 2025 Myanmar earthquake or the 2026 Venezuela earthquakes cause more deaths?",
+  "intent": "comparative",
+  "type": "comparative",
+  "answerable": true,
+  "reference_answer": "Venezuela (6,509) vs Myanmar (5,456)",
+  "reference_values": [
+   6509,
+   5456
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "myanmar_eq_2025__wikipedia__2026-12-08*",
+   "venezuela_eq_2026__wikipedia__2026-12-10*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia revs 2026-12-10 / 2026-12-08"
+ },
+ {
+  "id": "Q51",
+  "query": "Which was stronger, the 2025 Myanmar earthquake or the 2026 Venezuela earthquakes?",
+  "intent": "comparative",
+  "type": "comparative",
+  "answerable": true,
+  "reference_answer": "Myanmar M7.7 vs Venezuela M7.5",
+  "reference_values": [
+   7.7,
+   7.5
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "myanmar_eq_2025__usgs*",
+   "venezuela_eq_2026__usgs*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "USGS"
+ },
+ {
+  "id": "Q52",
+  "query": "Were more people killed by Hurricane Melissa or by the 2026 Nepal-Tibet floods?",
+  "intent": "comparative",
+  "type": "comparative",
+  "answerable": true,
+  "reference_answer": "5,409, 5,366, 93, 95",
+  "reference_values": [
+   5409,
+   5366,
+   93,
+   95
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2026__wikipedia__2026-12-09*",
+   "melissa_2025__nhc*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-12-09; NHC TCR"
+ },
+ {
+  "id": "Q53",
+  "query": "How many people died in the Nepal floods?",
+  "intent": "exact_lookup",
+  "type": "ambiguous",
+  "answerable": true,
+  "reference_answer": "Ambiguous: 2026 Nepal-Tibet floods (5,366 in Nepal); October 2025 floods have little evidence",
+  "reference_values": [
+   5366,
+   5409
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2026__wikipedia__2026-12-09*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-12-09"
+ },
+ {
+  "id": "Q54",
+  "query": "How many people died in the October 2025 Nepal floods?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "More than 60 (India and Nepal combined)",
+  "reference_values": [
+   60
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "nepal_flood_2025__*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Current events 2025-10-05: 'More than 60 people are killed in landslides in India and Nepal'"
+ },
+ {
+  "id": "Q55",
+  "query": "How many people died in Hurricane Katrina?",
+  "intent": "exact_lookup",
+  "type": "unanswerable",
+  "answerable": false,
+  "reference_answer": "(abstain)",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "not covered by the corpus"
+ },
+ {
+  "id": "Q56",
+  "query": "How many people died in the 2024 Noto earthquake?",
+  "intent": "exact_lookup",
+  "type": "unanswerable",
+  "answerable": false,
+  "reference_answer": "(abstain)",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "not covered by the corpus"
+ },
+ {
+  "id": "Q57",
+  "query": "How many people died in Brazil because of the 2026 Venezuela earthquakes?",
+  "intent": "exact_lookup",
+  "type": "exact",
+  "answerable": true,
+  "reference_answer": "2",
+  "reference_values": [
+   2
+  ],
+  "tolerance": 0.0,
+  "relevant_docs": [
+   "venezuela_eq_2026__wikipedia__2026-12-10*",
+   "venezuela_eq_2026__wikipedia__2026-08-29*"
+  ],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Wikipedia rev. 2026-12-10 casualty table: 'Brazil - Deaths: 2' (originally drafted as unanswerable; corrected after the system's answer was checked against the source)"
+ },
+ {
+  "id": "Q58",
+  "query": "How many people died in Canada because of Hurricane Melissa?",
+  "intent": "exact_lookup",
+  "type": "unanswerable",
+  "answerable": false,
+  "reference_answer": "(abstain)",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "not covered by the corpus"
+ },
+ {
+  "id": "Q59",
+  "query": "How many people were killed in India by the 2025 Myanmar earthquake?",
+  "intent": "exact_lookup",
+  "type": "unanswerable",
+  "answerable": false,
+  "reference_answer": "(abstain)",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "not covered by the corpus"
+ },
+ {
+  "id": "Q60",
+  "query": "How many people died in Hurricane Helene?",
+  "intent": "exact_lookup",
+  "type": "unanswerable",
+  "answerable": false,
+  "reference_answer": "(abstain)",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "not covered by the corpus"
+ },
+ {
+  "id": "Q61",
+  "query": "How many people died in Argentina because of the 2026 Venezuela earthquakes?",
+  "intent": "exact_lookup",
+  "type": "unanswerable",
+  "answerable": false,
+  "reference_answer": "(abstain)",
+  "reference_values": [],
+  "tolerance": 0.0,
+  "relevant_docs": [],
+  "evidence_keywords": [],
+  "answer_kind": "value",
+  "verified_by": "Argentina is not mentioned in any corpus document"
+ }
+]

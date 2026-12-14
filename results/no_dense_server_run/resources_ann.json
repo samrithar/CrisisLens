@@ -1,0 +1,30 @@
+{
+ "synthetic_100k": {
+  "n_vectors": 100000,
+  "rows": [
+   {
+    "index": "flat(exact)",
+    "ms_per_query": 17.583,
+    "recall@10_vs_exact": 1.0
+   },
+   {
+    "index": "hnsw(M=32,ef=16)",
+    "ms_per_query": 0.108,
+    "recall@10_vs_exact": 0.621,
+    "build_s": 5.76
+   },
+   {
+    "index": "hnsw(M=32,ef=64)",
+    "ms_per_query": 0.182,
+    "recall@10_vs_exact": 0.7565,
+    "build_s": 5.76
+   },
+   {
+    "index": "hnsw(M=32,ef=256)",
+    "ms_per_query": 0.4,
+    "recall@10_vs_exact": 0.909,
+    "build_s": 5.76
+   }
+  ]
+ }
+}

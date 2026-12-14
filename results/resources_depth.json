@@ -1,0 +1,26 @@
+[
+ {
+  "k": 3,
+  "accuracy": 0.6885,
+  "attribution": 0.6667,
+  "ms_median": 31.8
+ },
+ {
+  "k": 5,
+  "accuracy": 0.6885,
+  "attribution": 0.6478,
+  "ms_median": 30.4
+ },
+ {
+  "k": 8,
+  "accuracy": 0.6557,
+  "attribution": 0.6541,
+  "ms_median": 30.7
+ },
+ {
+  "k": 15,
+  "accuracy": 0.6557,
+  "attribution": 0.673,
+  "ms_median": 31.0
+ }
+]

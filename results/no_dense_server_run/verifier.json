@@ -1,0 +1,38 @@
+{
+ "n_claims": 584,
+ "types": {
+  "definition": 109,
+  "event": 120,
+  "location": 120,
+  "number": 115,
+  "original": 120
+ },
+ "lexical_overlap": {
+  "accuracy": 0.801,
+  "precision_unsupported": 0.8,
+  "recall_unsupported": 1.0,
+  "f1_unsupported": 0.889,
+  "accuracy_by_type": {
+   "definition": 1.0,
+   "event": 1.0,
+   "location": 1.0,
+   "number": 1.0,
+   "original": 0.033
+  },
+  "ms_per_claim": 0.04
+ },
+ "rules_only(numeric+slots)": {
+  "accuracy": 0.926,
+  "precision_unsupported": 0.998,
+  "recall_unsupported": 0.909,
+  "f1_unsupported": 0.952,
+  "accuracy_by_type": {
+   "definition": 1.0,
+   "event": 1.0,
+   "location": 0.658,
+   "number": 0.991,
+   "original": 0.992
+  },
+  "ms_per_claim": 1.42
+ }
+}

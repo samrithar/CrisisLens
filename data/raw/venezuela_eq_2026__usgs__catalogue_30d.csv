@@ -1,0 +1,10 @@
+time,latitude,longitude,depth,mag,magType,nst,gap,dmin,rms,net,id,updated,place,type,horizontalError,depthError,magError,magNst,status,locationSource,magSource
+2026-06-24T22:04:31.806Z,10.3713,-68.5564,10,7.2,mww,120,21,1.027,0.59,us,us6000t7zc,2026-09-04T15:40:50.040Z,"20 km E of San Felipe, Venezuela",earthquake,5.92,1.713,0.058,29,reviewed,us,us
+2026-06-24T22:05:04.053Z,10.5955,-67.2205,10,7.5,mww,64,39,0.422,0.63,us,us6000t7zp,2026-12-07T20:19:40.609Z,"20 km W of Catia La Mar, Venezuela",earthquake,6.43,1.886,0.036,75,reviewed,us,us
+2026-06-24T22:23:57.864Z,10.9006,-67.1675,10,4.5,mb,31,134,2.639,0.84,us,us6000t80d,2026-09-04T15:40:50.040Z,"35 km NNW of Catia La Mar, Venezuela",earthquake,6.82,1.8,0.135,16,reviewed,us,us
+2026-06-24T22:54:00.283Z,10.8819,-67.0282,10,5,mb,25,68,2.502,0.79,us,us6000t9w3,2026-09-04T15:40:55.040Z,"30 km N of Catia La Mar, Venezuela",earthquake,7.64,1.93,0.17,11,reviewed,us,us
+2026-06-26T22:16:10.504Z,10.6035,-67.5997,10,4.7,mww,77,38,0.637,0.82,us,us6000t8k6,2026-09-15T23:40:44.040Z,"33 km N of El Limón, Venezuela",earthquake,5.77,1.898,0.103,9,reviewed,us,us
+2026-06-27T19:20:37.253Z,10.6767,-67.6133,10,4.8,mww,72,41,3.018,0.8,us,us6000t8q8,2026-09-15T23:40:54.040Z,"41 km N of El Limón, Venezuela",earthquake,7.01,1.876,0.11,8,reviewed,us,us
+2026-06-28T08:46:09.312Z,10.6091,-68.3699,10,4.5,mb,41,175,2.814,0.74,us,us6000t8su,2026-09-15T23:41:00.040Z,"11 km SW of Boca de Aroa, Venezuela",earthquake,13.22,1.953,0.06,80,reviewed,us,us
+2026-06-29T11:01:02.693Z,10.7743,-66.7938,10,4.6,mb,108,58,2.251,0.53,us,us6000t8yf,2026-09-15T23:41:11.040Z,"19 km NNE of Caraballeda, Venezuela",earthquake,6.36,1.881,0.042,169,reviewed,us,us
+2026-07-08T23:56:00.177Z,10.5193,-68.558,10,4.5,mb,25,86,2.613,1.16,us,us7000t0qk,2026-09-19T21:50:37.040Z,"15 km SE of Yumare, Venezuela",earthquake,7.36,1.898,0.164,11,reviewed,us,us

@@ -1,0 +1,41 @@
+[
+ {
+  "chunk_words": 60,
+  "overlap": 15,
+  "chunks": 4233,
+  "facts": 1969,
+  "build_s": 37.8,
+  "recall@5_adaptive": 0.1987,
+  "recall@5_bm25": 0.1434,
+  "recall@5_dense": 0.2682,
+  "accuracy": 0.7377,
+  "attribution": 0.6918,
+  "ms_median": 17.3
+ },
+ {
+  "chunk_words": 120,
+  "overlap": 30,
+  "chunks": 2135,
+  "facts": 2151,
+  "build_s": 34.7,
+  "recall@5_adaptive": 0.3327,
+  "recall@5_bm25": 0.2,
+  "recall@5_dense": 0.3374,
+  "accuracy": 0.6721,
+  "attribution": 0.6667,
+  "ms_median": 17.6
+ },
+ {
+  "chunk_words": 250,
+  "overlap": 60,
+  "chunks": 1033,
+  "facts": 2145,
+  "build_s": 24.4,
+  "recall@5_adaptive": 0.3568,
+  "recall@5_bm25": 0.2432,
+  "recall@5_dense": 0.3306,
+  "accuracy": 0.6885,
+  "attribution": 0.7284,
+  "ms_median": 16.6
+ }
+]

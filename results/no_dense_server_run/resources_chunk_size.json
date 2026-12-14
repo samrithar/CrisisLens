@@ -1,0 +1,38 @@
+[
+ {
+  "chunk_words": 60,
+  "overlap": 15,
+  "chunks": 3923,
+  "facts": 1902,
+  "build_s": 9.5,
+  "recall@5_adaptive": 0.1925,
+  "recall@5_bm25": 0.166,
+  "accuracy": 0.7377,
+  "attribution": 0.6981,
+  "ms_median": 7.3
+ },
+ {
+  "chunk_words": 120,
+  "overlap": 30,
+  "chunks": 1985,
+  "facts": 2080,
+  "build_s": 9.7,
+  "recall@5_adaptive": 0.2742,
+  "recall@5_bm25": 0.2113,
+  "accuracy": 0.6885,
+  "attribution": 0.6855,
+  "ms_median": 6.2
+ },
+ {
+  "chunk_words": 250,
+  "overlap": 60,
+  "chunks": 959,
+  "facts": 2064,
+  "build_s": 9.6,
+  "recall@5_adaptive": 0.3716,
+  "recall@5_bm25": 0.2636,
+  "accuracy": 0.6885,
+  "attribution": 0.7346,
+  "ms_median": 7.5
+ }
+]
