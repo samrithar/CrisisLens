@@ -137,7 +137,7 @@ answer + evidence + conflicts + explained differences + decision → app.py
 | Document type | TF-IDF + logistic regression | 50 documents are too few for a transformer; 0.96 vs 0.32 for rules |
 | Optional wording | `qwen2.5` 0.5B / 1.5B (Ollama) | local; output is re-verified; extractive answers are the default |
 
-The full architecture (every step with its function and line number, model rationale, and where each function is called) is in **[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)**.
+
 
 ## Repository layout
 | Path | Content |
